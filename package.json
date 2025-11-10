@@ -10,7 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@libsql/client": "^0.15.15",
     "dotenv": "^17.2.3",
+    "drizzle-orm": "^0.44.7",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
@@ -20,6 +22,7 @@
     "@typescript-eslint/eslint-plugin": "^7.1.1",
     "@typescript-eslint/parser": "^7.1.1",
     "@vitejs/plugin-react": "^4.2.1",
+    "drizzle-kit": "^0.31.6",
     "electron": "^30.0.1",
     "electron-builder": "^24.13.3",
     "eslint": "^8.57.0",

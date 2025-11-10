@@ -1,8 +1,10 @@
+import 'dotenv/config'
 import { app, BrowserWindow } from 'electron'
 // import { createRequire } from 'node:module'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
-import 'dotenv/config'
+// import {db } 
+
 
 console.log(process.env.DATA)
 console.log("testing")
