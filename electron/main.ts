@@ -3,7 +3,15 @@ import { app, BrowserWindow } from 'electron'
 // import { createRequire } from 'node:module'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
-// import {db } 
+import { usersTable } from "../drizzle/schema.ts"
+import { db } from "../drizzle/db.ts"
+
+async function getUser()  {
+  const user = await db.select().from(usersTable)
+  console.log(user)
+}
+
+getUser()
 
 
 console.log(process.env.DATA)
